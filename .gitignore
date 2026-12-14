@@ -1,0 +1,25 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+third_party/*
+!third_party/.gitkeep
+results/*
+!results/.gitkeep
+!results/summary/
+
+# keep the pilot evidence the README cites
+!results/pilot/
+!results/pilot_run.log
+.DS_Store
+
+# core logic stays private
+src/divergence/guarded_agent.py
+# setup files and internal notes
+.env.example
+scripts/*.sh
+RESULTS.md
+STATUS.md
+.claude/
+CLAUDE.md
