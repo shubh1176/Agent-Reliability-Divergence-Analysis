@@ -1,0 +1,1226 @@
+2026-12-14 13:35:04.994 +05:30 | DEBUG    | tau2.registry:<module>:297 - Voice dependencies not installed, skipping voice user registration
+╭────────────────────────── Simulation Configuration ──────────────────────────╮
+│ Domain: airline  Task Set: Default  Tasks: 0, 10, 11, 13, 19, 20             │
+│ Trials: 3  Max Steps: 60  Max Errors: 10                                     │
+│                                                                              │
+│ Agent: llm_agent → ollama_chat/qwen2.5:3b-instruct                           │
+│ User:  user_simulator → ollama_chat/qwen2.5:3b-instruct                      │
+│                                                                              │
+│ Save: results/pilot/baseline  Concurrency: 1  Verbose: False                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+fatal: not a git repository (or any of the parent directories): .git
+2026-12-14 13:35:06.155 +05:30 | ERROR    | tau2.utils.utils:get_commit_hash:99 - Failed to get git hash: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+
+Resuming run from 15 runs. 3 runs remaining.
+Skipping task 0, trial 1 because it has already been run.
+Skipping task 10, trial 1 because it has already been run.
+Skipping task 13, trial 1 because it has already been run.
+Skipping task 19, trial 1 because it has already been run.
+Skipping task 20, trial 1 because it has already been run.
+Skipping task 0, trial 2 because it has already been run.
+Skipping task 10, trial 2 because it has already been run.
+Skipping task 13, trial 2 because it has already been run.
+Skipping task 19, trial 2 because it has already been run.
+Skipping task 20, trial 2 because it has already been run.
+Skipping task 0, trial 3 because it has already been run.
+Skipping task 10, trial 3 because it has already been run.
+Skipping task 13, trial 3 because it has already been run.
+Skipping task 19, trial 3 because it has already been run.
+Skipping task 20, trial 3 because it has already been run.
+2/6 (trial 1/3). Running task 11, trial 1
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(30s)
+2026-12-14 13:35:54.916 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:35:54.927 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(11s R1)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(41s R1)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(71s R1)
+2026-12-14 13:37:32.275 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:37:32.326 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(4s R2)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(34s R2)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(64s R2)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(94s R2)
+2026-12-14 13:39:12.972 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:39:13.098 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(23s R3)
+Status: 15/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.0(53s R3)
+2026-12-14 13:40:17.932 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:40:17.987 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 11 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+2/6 (trial 2/3). Running task 11, trial 2
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(18s)
+2026-12-14 13:41:03.301 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:41:04.420 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:41:04.430 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 1/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(2s R1)
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(32s R1)
+2026-12-14 13:41:54.838 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:41:56.079 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:41:56.090 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 2/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(10s R2)
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(40s R2)
+2026-12-14 13:42:50.164 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:42:51.247 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:42:51.257 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 3/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(15s R3)
+Status: 16/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.1(45s R3)
+2026-12-14 13:43:44.361 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:43:45.357 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:43:45.368 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Task 11 failed permanently after 4 attempts: litellm.InternalServerError: 
+InternalServerError: OpenAIException - Illegal header value b'Bearer '
+2/6 (trial 3/3). Running task 11, trial 3
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(21s)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(51s)
+2026-12-14 13:45:01.818 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:45:02.977 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:45:02.986 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 1/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(3s R1)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(33s R1)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(63s R1)
+2026-12-14 13:46:17.268 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:46:18.281 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:46:18.291 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 2/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(18s R2)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(48s R2)
+2026-12-14 13:47:32.903 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:47:33.917 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:47:33.925 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 3/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(3s R3)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(33s R3)
+Status: 17/18 complete. Avg reward: 0.13 (N=15). 1 running: 11.2(63s R3)
+2026-12-14 13:48:49.452 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 13:48:50.497 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 13:48:50.507 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Task 11 failed permanently after 4 attempts: litellm.InternalServerError: 
+InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+Successfully completed all simulations!
+To review the simulations, run: tau2 view
+╭───────────────────────── Agent Performance Metrics ──────────────────────────╮
+│   ═══ Overview ═══                                                           │
+│   Total Simulations         18                                               │
+│   ⚠️  Infra Errors          3 (excluded from metrics below)                  │
+│   Evaluated                 15                                               │
+│   Total Tasks               5                                                │
+│                                                                              │
+│   ═══ Reward Metrics ═══                                                     │
+│   🏆 Average Reward         0.1333                                           │
+│      Pass^1                 0.111                                            │
+│      Pass^2                 0.056                                            │
+│      Pass^3                 0.000                                            │
+│   💰 Avg Cost/Conversation  n/a                                              │
+│                                                                              │
+│   ═══ Action Metrics ═══                                                     │
+│   📖 Read Actions           -                                                │
+│   ✏️  Write Actions         0/4 (0.0%)                                       │
+│                                                                              │
+│   ═══ DB Match ═══                                                           │
+│   🗄️  DB Match              ✓ 2 / ✗ 6 (25.0%)                                │
+│                                                                              │
+│   ═══ Authentication ═══                                                     │
+│      Not Checked            15                                               │
+│                                                                              │
+│   ═══ Termination ═══                                                        │
+│   🛑 Normal Stop            8 (👤 8 / 🤖 0)                                  │
+│   ⏱️  Max Steps             6                                                │
+│   💥 Error                  1                                                │
+│   🔌 Infra Error            3                                                │
+│                                                                              │
+│   ═══ LLM Judge Review ═══                                                   │
+│   🤖 Agent Errors           0 errors                                         │
+│      Sims by severity       -                                                │
+│   👤 User Errors            0 errors                                         │
+│      Sims by severity       -                                                │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2026-12-14 13:48:55.858 +05:30 | DEBUG    | tau2.registry:<module>:297 - Voice dependencies not installed, skipping voice user registration
+╭────────────────────────── Simulation Configuration ──────────────────────────╮
+│ Domain: airline  Task Set: Default  Tasks: 0, 10, 11, 13, 19, 20             │
+│ Trials: 3  Max Steps: 60  Max Errors: 10                                     │
+│                                                                              │
+│ Agent: guarded_agent → ollama_chat/qwen2.5:3b-instruct                       │
+│ User:  user_simulator → ollama_chat/qwen2.5:3b-instruct                      │
+│                                                                              │
+│ Save: results/pilot/targeted  Concurrency: 1  Verbose: False                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+fatal: not a git repository (or any of the parent directories): .git
+2026-12-14 13:48:56.809 +05:30 | ERROR    | tau2.utils.utils:get_commit_hash:99 - Failed to get git hash: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+
+Resuming run from 14 runs. 4 runs remaining.
+Skipping task 0, trial 1 because it has already been run.
+Skipping task 10, trial 1 because it has already been run.
+Skipping task 13, trial 1 because it has already been run.
+Skipping task 19, trial 1 because it has already been run.
+Skipping task 20, trial 1 because it has already been run.
+Skipping task 0, trial 2 because it has already been run.
+Skipping task 10, trial 2 because it has already been run.
+Skipping task 11, trial 2 because it has already been run.
+Skipping task 13, trial 2 because it has already been run.
+Skipping task 0, trial 3 because it has already been run.
+Skipping task 10, trial 3 because it has already been run.
+Skipping task 13, trial 3 because it has already been run.
+Skipping task 19, trial 3 because it has already been run.
+Skipping task 20, trial 3 because it has already been run.
+2/6 (trial 1/3). Running task 11, trial 1
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(30s)
+2026-12-14 13:49:54.953 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:49:54.963 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(2s R1)
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(32s R1)
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(62s R1)
+2026-12-14 13:50:58.067 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:50:58.113 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(29s R2)
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(59s R2)
+2026-12-14 13:52:21.553 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:52:21.588 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(5s R3)
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(35s R3)
+Status: 14/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.0(65s R3)
+2026-12-14 13:53:36.500 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:53:36.574 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 11 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+4/6 (trial 2/3). Running task 19, trial 2
+Status: 15/18 complete. Avg reward: 0.21 (N=14). 1 running: 19.1(20s)
+2026-12-14 13:54:19.084 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:54:19.089 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.21 (N=14). 1 running: 19.1(8s R1)
+2026-12-14 13:54:51.710 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:54:51.759 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.21 (N=14). 1 running: 19.1(5s R2)
+2026-12-14 13:55:23.273 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:55:23.321 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 15/18 complete. Avg reward: 0.21 (N=14). 1 running: 19.1(4s R3)
+2026-12-14 13:55:56.616 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 13:55:56.676 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 19 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 19 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+5/6 (trial 2/3). Running task 20, trial 2
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(0s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(30s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(60s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(90s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(120s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(150s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(180s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(210s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(240s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(270s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(300s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(330s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(360s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(390s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(420s)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(450s)
+2026-12-14 14:03:27.969 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:03:27.992 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(29s R1)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(59s R1)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(89s R1)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(119s R1)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(149s R1)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(179s R1)
+2026-12-14 14:06:50.909 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:06:50.995 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(6s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(36s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(66s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(96s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(126s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(156s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(186s R2)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(216s R2)
+2026-12-14 14:10:46.368 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:10:46.421 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(11s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(41s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(71s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(101s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(131s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(161s R3)
+Status: 16/18 complete. Avg reward: 0.21 (N=14). 1 running: 20.1(191s R3)
+2026-12-14 14:14:18.735 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:14:18.806 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 20 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 20 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+2/6 (trial 3/3). Running task 11, trial 3
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(8s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(38s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(68s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(99s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(129s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(159s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(189s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(219s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(249s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(279s)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(309s)
+2026-12-14 14:19:50.552 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(339s)
+2026-12-14 14:20:06.936 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 14:20:07.509 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+2026-12-14 14:20:08.290 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 14:20:08.302 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 1/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(19s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(49s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(79s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(109s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(139s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(169s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(199s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(229s R1)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(259s R1)
+2026-12-14 14:24:37.067 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 14:24:39.843 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 14:24:39.860 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 2/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(18s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(48s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(78s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(108s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(138s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(168s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(198s R2)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(228s R2)
+2026-12-14 14:28:44.240 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 14:28:45.403 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 14:28:45.415 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 3/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(12s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(42s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(72s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(102s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(132s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(162s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(192s R3)
+Status: 17/18 complete. Avg reward: 0.21 (N=14). 1 running: 11.2(222s R3)
+2026-12-14 14:32:31.984 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 14:32:33.056 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 14:32:33.065 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Task 11 failed permanently after 4 attempts: litellm.InternalServerError: 
+InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+Successfully completed all simulations!
+To review the simulations, run: tau2 view
+╭───────────────────────── Agent Performance Metrics ──────────────────────────╮
+│   ═══ Overview ═══                                                           │
+│   Total Simulations         18                                               │
+│   ⚠️  Infra Errors          4 (excluded from metrics below)                  │
+│   Evaluated                 14                                               │
+│   Total Tasks               6                                                │
+│                                                                              │
+│   ═══ Reward Metrics ═══                                                     │
+│   🏆 Average Reward         0.2143                                           │
+│      Pass^1                 0.167                                            │
+│      Pass^2                 0.167                                            │
+│      Pass^3                 0.167                                            │
+│   💰 Avg Cost/Conversation  n/a                                              │
+│                                                                              │
+│   ═══ Action Metrics ═══                                                     │
+│   📖 Read Actions           -                                                │
+│   ✏️  Write Actions         0/2 (0.0%)                                       │
+│                                                                              │
+│   ═══ DB Match ═══                                                           │
+│   🗄️  DB Match              ✓ 3 / ✗ 5 (37.5%)                                │
+│                                                                              │
+│   ═══ Authentication ═══                                                     │
+│      Not Checked            14                                               │
+│                                                                              │
+│   ═══ Termination ═══                                                        │
+│   🛑 Normal Stop            8 (👤 8 / 🤖 0)                                  │
+│   ⏱️  Max Steps             5                                                │
+│   💥 Error                  1                                                │
+│   🔌 Infra Error            4                                                │
+│                                                                              │
+│   ═══ LLM Judge Review ═══                                                   │
+│   🤖 Agent Errors           0 errors                                         │
+│      Sims by severity       -                                                │
+│   👤 User Errors            0 errors                                         │
+│      Sims by severity       -                                                │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2026-12-14 14:32:38.489 +05:30 | DEBUG    | tau2.registry:<module>:297 - Voice dependencies not installed, skipping voice user registration
+╭────────────────────────── Simulation Configuration ──────────────────────────╮
+│ Domain: airline  Task Set: Default  Tasks: 0, 10, 11, 13, 19, 20             │
+│ Trials: 3  Max Steps: 60  Max Errors: 10                                     │
+│                                                                              │
+│ Agent: guarded_agent → ollama_chat/qwen2.5:3b-instruct                       │
+│ User:  user_simulator → ollama_chat/qwen2.5:3b-instruct                      │
+│                                                                              │
+│ Save: results/pilot/always_on  Concurrency: 1  Verbose: False                │
+╰──────────────────────────────────────────────────────────────────────────────╯
+fatal: not a git repository (or any of the parent directories): .git
+2026-12-14 14:32:39.436 +05:30 | ERROR    | tau2.utils.utils:get_commit_hash:99 - Failed to get git hash: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+
+Resuming run from 0 runs. 18 runs remaining.
+0/6 (trial 1/3). Running task 0, trial 1
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(30s)
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(60s)
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(90s)
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(120s)
+2026-12-14 14:35:07.234 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(150s)
+Status: 0/18 complete. Avg reward: N/A. 1 running: 0.0(180s)
+2026-12-14 14:35:52.363 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 14:35:53.103 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 0                                                                   │
+│ Trial: 0                                                                     │
+│ Duration: 191.64s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+1/6 (trial 1/3). Running task 10, trial 1
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(16s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(46s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(76s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(106s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(136s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(166s)
+Status: 1/18 complete. Avg reward: 0.00 (N=1). 1 running: 10.0(196s)
+2026-12-14 14:39:35.422 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 10                                                                  │
+│ Trial: 0                                                                     │
+│ Duration: 220.60s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2/6 (trial 1/3). Running task 11, trial 1
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(3s)
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(33s)
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(63s)
+2026-12-14 14:40:51.147 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:40:51.159 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(19s R1)
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(49s R1)
+2026-12-14 14:41:51.566 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:41:51.626 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(18s R2)
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(48s R2)
+2026-12-14 14:42:49.388 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:42:49.434 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 11: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(20s R3)
+Status: 2/18 complete. Avg reward: 0.00 (N=2). 1 running: 11.0(50s R3)
+2026-12-14 14:43:46.825 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:43:46.864 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 11 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+3/6 (trial 1/3). Running task 13, trial 1
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(23s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(53s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(83s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(113s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(143s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(173s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(203s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(233s)
+Status: 3/18 complete. Avg reward: 0.00 (N=2). 1 running: 13.0(263s)
+2026-12-14 14:48:21.741 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 13                                                                  │
+│ Trial: 0                                                                     │
+│ Duration: 273.64s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.MAX_STEPS                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 ()                                                         │
+│                                                                              │
+│ Additional Info:                                                             │
+│ note: Simulation terminated prematurely. Termination reason: max_steps       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+4/6 (trial 1/3). Running task 19, trial 1
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(18s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(48s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(78s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(108s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(138s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(168s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(198s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(228s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(258s)
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(288s)
+2026-12-14 14:53:38.356 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+Status: 4/18 complete. Avg reward: 0.00 (N=3). 1 running: 19.0(318s)
+2026-12-14 14:53:40.086 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 19                                                                  │
+│ Trial: 0                                                                     │
+│ Duration: 314.08s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Action Checks:                                                               │
+│ - 0: agent cancel_reservation [write] ❌ 0.0                                 │
+│                                                                              │
+│ Partial Action Reward: 0/1 (0.0%)                                            │
+│   Write: 0/1 (0.0%)                                                          │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: None                                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+5/6 (trial 1/3). Running task 20, trial 1
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(30s)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(60s)
+2026-12-14 14:55:04.415 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:55:04.424 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(6s R1)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(36s R1)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(66s R1)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(96s R1)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(126s R1)
+2026-12-14 14:57:14.002 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:57:14.057 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(26s R2)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(56s R2)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(86s R2)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(116s R2)
+2026-12-14 14:59:31.428 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 14:59:31.470 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(9s R3)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(39s R3)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(69s R3)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(99s R3)
+Status: 5/18 complete. Avg reward: 0.00 (N=4). 1 running: 20.0(129s R3)
+2026-12-14 15:01:47.802 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:01:47.877 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 20 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 20 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+0/6 (trial 2/3). Running task 0, trial 2
+Status: 6/18 complete. Avg reward: 0.00 (N=4). 1 running: 0.1(22s)
+Status: 6/18 complete. Avg reward: 0.00 (N=4). 1 running: 0.1(52s)
+2026-12-14 15:02:48.161 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 0                                                                   │
+│ Trial: 1                                                                     │
+│ Duration: 59.02s                                                             │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ✅ 1.0000 (COMMUNICATE: 1.0, DB: 1.0)                                │
+│                                                                              │
+│ DB Check:✅ 1.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+1/6 (trial 2/3). Running task 10, trial 2
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(21s)
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(51s)
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(81s)
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(111s)
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(141s)
+Status: 7/18 complete. Avg reward: 0.20 (N=5). 1 running: 10.1(171s)
+2026-12-14 15:05:52.987 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 10                                                                  │
+│ Trial: 1                                                                     │
+│ Duration: 182.64s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2/6 (trial 2/3). Running task 11, trial 2
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(16s)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(46s)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(76s)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(106s)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(136s)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(166s)
+2026-12-14 15:09:05.763 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:09:06.968 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:09:06.978 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 1/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(3s R1)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(33s R1)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(63s R1)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(93s R1)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(123s R1)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(153s R1)
+2026-12-14 15:12:04.124 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:12:07.031 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:12:07.070 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 2/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(3s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(33s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(63s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(93s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(123s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(153s R2)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(183s R2)
+2026-12-14 15:15:24.034 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:15:26.404 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:15:26.415 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 3/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(14s R3)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(44s R3)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(74s R3)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(104s R3)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(134s R3)
+Status: 8/18 complete. Avg reward: 0.17 (N=6). 1 running: 11.1(164s R3)
+2026-12-14 15:18:28.024 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:18:29.433 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:18:29.441 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Task 11 failed permanently after 4 attempts: litellm.InternalServerError: 
+InternalServerError: OpenAIException - Illegal header value b'Bearer '
+3/6 (trial 2/3). Running task 13, trial 2
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(11s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(41s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(71s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(101s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(131s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(161s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(191s)
+Status: 9/18 complete. Avg reward: 0.17 (N=6). 1 running: 13.1(221s)
+2026-12-14 15:22:37.507 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 13                                                                  │
+│ Trial: 1                                                                     │
+│ Duration: 246.43s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.MAX_STEPS                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 ()                                                         │
+│                                                                              │
+│ Additional Info:                                                             │
+│ note: Simulation terminated prematurely. Termination reason: max_steps       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+4/6 (trial 2/3). Running task 19, trial 2
+Status: 10/18 complete. Avg reward: 0.14 (N=7). 1 running: 19.1(3s)
+Status: 10/18 complete. Avg reward: 0.14 (N=7). 1 running: 19.1(33s)
+2026-12-14 15:23:17.697 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:23:17.701 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 10/18 complete. Avg reward: 0.14 (N=7). 1 running: 19.1(23s R1)
+2026-12-14 15:23:49.380 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:23:49.405 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 10/18 complete. Avg reward: 0.14 (N=7). 1 running: 19.1(21s R2)
+2026-12-14 15:24:21.721 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:24:21.769 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 10/18 complete. Avg reward: 0.14 (N=7). 1 running: 19.1(19s R3)
+2026-12-14 15:24:53.599 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:24:53.670 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 19 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 19 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+5/6 (trial 2/3). Running task 20, trial 2
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(17s)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(47s)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(77s)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(107s)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(137s)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(167s)
+2026-12-14 15:27:56.945 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:27:56.950 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(14s R1)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(44s R1)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(74s R1)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(104s R1)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(134s R1)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(164s R1)
+2026-12-14 15:31:00.471 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:31:00.565 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(10s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(40s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(70s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(100s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(130s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(160s R2)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(190s R2)
+2026-12-14 15:34:24.957 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:34:25.281 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 20 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 20: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(15s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(45s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(75s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(105s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(135s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(165s R3)
+Status: 11/18 complete. Avg reward: 0.14 (N=7). 1 running: 20.1(195s R3)
+2026-12-14 15:37:43.527 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 15:37:43.894 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 20 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 20 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+0/6 (trial 3/3). Running task 0, trial 3
+Status: 12/18 complete. Avg reward: 0.14 (N=7). 1 running: 0.2(27s)
+Status: 12/18 complete. Avg reward: 0.14 (N=7). 1 running: 0.2(57s)
+2026-12-14 15:39:09.733 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+Status: 12/18 complete. Avg reward: 0.14 (N=7). 1 running: 0.2(87s)
+2026-12-14 15:39:14.938 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:39:15.488 +05:30 | WARNING  | tau2.domains.airline.tools:cancel_reservation:433 - Seats release not implemented for cancellation!!!
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 0                                                                   │
+│ Trial: 2                                                                     │
+│ Duration: 89.15s                                                             │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+1/6 (trial 3/3). Running task 10, trial 3
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(25s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(55s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(85s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(115s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(145s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(175s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(205s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(235s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(265s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(295s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(325s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(355s)
+Status: 13/18 complete. Avg reward: 0.12 (N=8). 1 running: 10.2(385s)
+2026-12-14 15:45:58.202 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 10                                                                  │
+│ Trial: 2                                                                     │
+│ Duration: 401.12s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 (COMMUNICATE: 1.0, DB: 0.0)                                │
+│                                                                              │
+│ DB Check:❌ 0.0                                                              │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: {'note': 'No actions to evaluate'}                                   │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+2/6 (trial 3/3). Running task 11, trial 3
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(11s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(41s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(71s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(101s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(131s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(161s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(191s)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(221s)
+2026-12-14 15:49:53.553 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:49:54.691 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:49:54.702 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 1/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 1/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(16s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(46s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(76s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(106s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(136s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(166s R1)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(196s R1)
+2026-12-14 15:53:26.024 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:53:27.543 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:53:27.552 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 2/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 2/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(13s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(43s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(73s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(103s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(133s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(163s R2)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(193s R2)
+2026-12-14 15:57:01.524 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 15:57:02.594 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 15:57:02.603 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 11 failed (attempt 3/4): litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Retry 3/3 for task 11: litellm.InternalServerError: InternalServerError: 
+OpenAIException - Illegal header value b'Bearer '
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(8s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(38s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(68s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(98s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(128s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(158s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(188s R3)
+Status: 14/18 complete. Avg reward: 0.11 (N=9). 1 running: 11.2(218s R3)
+2026-12-14 16:00:44.611 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+2026-12-14 16:00:45.749 +05:30 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+2026-12-14 16:00:45.762 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 11 failed after 4 attempts: litellm.InternalServerError: InternalServerError: OpenAIException - Illegal header value b'Bearer '
+
+  Task 11 failed permanently after 4 attempts: litellm.InternalServerError: 
+InternalServerError: OpenAIException - Illegal header value b'Bearer '
+3/6 (trial 3/3). Running task 13, trial 3
+Status: 15/18 complete. Avg reward: 0.11 (N=9). 1 running: 13.2(25s)
+Status: 15/18 complete. Avg reward: 0.11 (N=9). 1 running: 13.2(55s)
+Status: 15/18 complete. Avg reward: 0.11 (N=9). 1 running: 13.2(85s)
+Status: 15/18 complete. Avg reward: 0.11 (N=9). 1 running: 13.2(115s)
+Status: 15/18 complete. Avg reward: 0.11 (N=9). 1 running: 13.2(145s)
+2026-12-14 16:03:22.136 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 13                                                                  │
+│ Trial: 2                                                                     │
+│ Duration: 154.65s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.USER_STOP                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ✅ 1.0000 (COMMUNICATE: 1.0, DB: 1.0)                                │
+│                                                                              │
+│ DB Check:✅ 1.0                                                              │
+│                                                                              │
+│ Action Checks:                                                               │
+│ - 0: agent transfer_to_human_agents [generic] ❌ 0.0                         │
+│                                                                              │
+│ Partial Action Reward: 0/1 (0.0%)                                            │
+│                                                                              │
+│ Additional Info:                                                             │
+│ env: None                                                                    │
+│ nl: None                                                                     │
+│ communicate: {'communicate_scoring': {'scorer': 'semantic', 'judge':         │
+│ {'model': 'gpt-5.5', 'model_args': {'reasoning_effort': 'low'},              │
+│ 'prompt_version': 'communicate-semantic-v1'}}, 'customer_language': None}    │
+│ action: None                                                                 │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+4/6 (trial 3/3). Running task 19, trial 3
+Status: 16/18 complete. Avg reward: 0.20 (N=10). 1 running: 19.2(18s)
+2026-12-14 16:03:56.048 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 16:03:56.052 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 1/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 1/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.20 (N=10). 1 running: 19.2(15s R1)
+2026-12-14 16:04:28.583 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 16:04:28.622 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 2/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 2/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.20 (N=10). 1 running: 19.2(13s R2)
+2026-12-14 16:05:00.565 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 16:05:00.630 +05:30 | WARNING  | tau2.runner.progress:run_with_retry:101 - Task 19 failed (attempt 3/4): AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Retry 3/3 for task 19: AssistantMessage must have either content or 
+tool_calls. Got AssistantMessage
+is_final_chunk: True
+Status: 16/18 complete. Avg reward: 0.20 (N=10). 1 running: 19.2(11s R3)
+2026-12-14 16:05:32.222 +05:30 | WARNING  | tau2.orchestrator.orchestrator:run:301 - Simulation loop exited with an exception — running emergency cleanup
+
+2026-12-14 16:05:32.253 +05:30 | ERROR    | tau2.runner.progress:run_with_retry:105 - Task 19 failed after 4 attempts: AssistantMessage must have either content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+
+  Task 19 failed permanently after 4 attempts: AssistantMessage must have either
+content or tool_calls. Got AssistantMessage
+is_final_chunk: True
+5/6 (trial 3/3). Running task 20, trial 3
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(9s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(39s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(69s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(99s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(129s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(159s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(189s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(219s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(249s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(279s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(309s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(339s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(369s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(399s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(429s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(459s)
+Status: 17/18 complete. Avg reward: 0.20 (N=10). 1 running: 20.2(489s)
+2026-12-14 16:14:03.406 +05:30 | WARNING  | tau2.utils.llm_utils:get_cost:794 - Agent message has no cost: Hi! How can I help you today?
+
+╭──────────────────────────── Simulation Overview ─────────────────────────────╮
+│ Task ID: 20                                                                  │
+│ Trial: 2                                                                     │
+│ Duration: 509.68s                                                            │
+│ Mode: half_duplex                                                            │
+│ Termination Reason: TerminationReason.MAX_STEPS                              │
+│ User Cost: $0.0000                                                           │
+│ Reward: ❌ 0.0000 ()                                                         │
+│                                                                              │
+│ Additional Info:                                                             │
+│ note: Simulation terminated prematurely. Termination reason: max_steps       │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Successfully completed all simulations!
+To review the simulations, run: tau2 view
+╭───────────────────────── Agent Performance Metrics ──────────────────────────╮
+│   ═══ Overview ═══                                                           │
+│   Total Simulations         18                                               │
+│   ⚠️  Infra Errors          7 (excluded from metrics below)                  │
+│   Evaluated                 11                                               │
+│   Total Tasks               5                                                │
+│                                                                              │
+│   ═══ Reward Metrics ═══                                                     │
+│   🏆 Average Reward         0.1818                                           │
+│      Pass^1                 0.111                                            │
+│      Pass^2                 0.000                                            │
+│      Pass^3                 0.000                                            │
+│   💰 Avg Cost/Conversation  n/a                                              │
+│                                                                              │
+│   ═══ Action Metrics ═══                                                     │
+│   📖 Read Actions           -                                                │
+│   ✏️  Write Actions         0/1 (0.0%)                                       │
+│                                                                              │
+│   ═══ DB Match ═══                                                           │
+│   🗄️  DB Match              ✓ 2 / ✗ 6 (25.0%)                                │
+│                                                                              │
+│   ═══ Authentication ═══                                                     │
+│      Not Checked            11                                               │
+│                                                                              │
+│   ═══ Termination ═══                                                        │
+│   🛑 Normal Stop            8 (👤 8 / 🤖 0)                                  │
+│   ⏱️  Max Steps             3                                                │
+│   🔌 Infra Error            7                                                │
+│                                                                              │
+│   ═══ LLM Judge Review ═══                                                   │
+│   🤖 Agent Errors           0 errors                                         │
+│      Sims by severity       -                                                │
+│   👤 User Errors            0 errors                                         │
+│      Sims by severity       -                                                │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+P2_PILOT_DONE
