@@ -1,0 +1,7 @@
+# Record exact, dated model IDs for every run (results depend on the user simulator).
+agent:
+  litellm_model: ollama_chat/qwen3:4b    # local, Q4, ~2.5 GB RAM
+  temperature: 0.0                        # pass^k still varies via the simulator + sampling
+user_simulator:
+  litellm_model: TODO-fill-dated-cheap-api-model   # keep FIXED for the whole study
+  temperature: 0.0
