@@ -1,0 +1,11 @@
+# Plan from research/problem_statements.md, Problem 2
+phase1_diagnose:
+  domains: [airline, telecom]     # start here; retail may be ~0 pass^k for small models
+  num_trials: 4                   # k for pass^k; raise to 8 if budget allows
+  num_tasks: null                 # null = all tasks in the domain
+phase2_intervene:
+  divergence_types: [id_grounding, argument_extraction, policy_branch, premature_end]
+  interventions: [grounding_check, self_consistency_vote, post_block_recovery]
+  vote_samples: 5
+  baseline: always_on_verification   # to measure the "verifier tax"
+metrics: [pass_1, pass_k, safe_pass_k, tokens_per_task, wall_clock]
