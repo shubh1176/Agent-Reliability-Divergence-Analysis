@@ -1,0 +1,44 @@
+[project]
+name = "divergence-targeting"
+version = "0.1.0"
+description = "Localizing run-to-run divergence in tool-agent-user agents and targeting compute at divergence points to raise pass^k (tau2-bench)."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"   # tau2 allows <3.14, but imports audioop (removed in 3.13)
+dependencies = [
+    # Installed editable from the pinned clone in third_party/ (created by scripts/setup.sh),
+    # because tau2 reads its task data from the repo's data/ directory.
+    "tau2",
+    "litellm",          # used by tau2; also lets us call Ollama as `ollama_chat/<model>`
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+    "rich>=13.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "ipykernel>=6.29",
+]
+
+[tool.uv.sources]
+tau2 = { path = "third_party/tau2-bench", editable = true }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/divergence"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

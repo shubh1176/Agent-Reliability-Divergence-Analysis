@@ -1,0 +1,17 @@
+# Mirror of pyproject.toml for plain pip users. Preferred: `bash scripts/setup.sh` (uses uv).
+# Clone first: git clone https://github.com/sierra-research/tau2-bench third_party/tau2-bench
+#              git -C third_party/tau2-bench checkout d92229001ad574251e4696545abcae1e74c3edaf
+-e ./third_party/tau2-bench
+litellm
+pyyaml>=6.0
+python-dotenv>=1.0
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+tqdm>=4.66
+rich>=13.7
+# dev
+pytest>=8.0
+ruff>=0.6
+ipykernel>=6.29
